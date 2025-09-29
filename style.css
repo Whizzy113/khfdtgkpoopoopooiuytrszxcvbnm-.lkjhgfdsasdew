@@ -1,0 +1,13 @@
+html{
+    overflow-x: hidden;
+}
+
+.hero-sec{
+    background: linear-gradient(
+        to right ,
+        purple ,
+        yellow
+    );
+    height: 400px;
+    place-content: center;
+}
